@@ -1,5 +1,6 @@
 # Pedestrian Trajectory Forecasting Using Regression Models
 
+[![Java CI](https://github.com/CarlosA019/pedestrian-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/CarlosA019/pedestrian-forecasting/actions/workflows/ci.yml)
 ![Java](https://img.shields.io/badge/Java-17+-ED8B00)
 ![Maven](https://img.shields.io/badge/Build-Maven-C71A36)
 ![Dataset](https://img.shields.io/badge/Dataset-ETH-2563EB)
