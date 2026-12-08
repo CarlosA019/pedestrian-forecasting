@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <rect width="800" height="360" rx="20" fill="#111827"/>
+
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="38" fill="#f9fafb" font-size="22" font-weight="bold">
+      Pedestrian Forecasting Performance
+    </text>
+
+    <text x="30" y="62" fill="#9ca3af" font-size="13">
+      ETH Dataset | 898 Test Windows | 2-Second Horizon
+    </text>
+
+    <rect x="30" y="84" width="12" height="12" rx="3" fill="#ea580c"/>
+    <text x="50" y="95" fill="#e5e7eb" font-size="13">Constant Velocity</text>
+
+    <rect x="220" y="84" width="12" height="12" rx="3" fill="#a855f7"/>
+    <text x="240" y="95" fill="#e5e7eb" font-size="13">Linear Regression</text>
+
+    <text x="30" y="130" fill="#f9fafb" font-size="16" font-weight="bold">
+      Average Displacement Error (ADE)
+    </text>
+
+    <rect x="30" y="145" width="286" height="25" rx="6" fill="#ea580c"/>
+    <text x="326" y="163" fill="#f9fafb" font-size="14">29.79 cm</text>
+
+    <rect x="30" y="180" width="227" height="25" rx="6" fill="#a855f7"/>
+    <text x="267" y="198" fill="#f9fafb" font-size="14">23.66 cm</text>
+
+    <text x="765" y="163" text-anchor="end" fill="#4ade80" font-size="24" font-weight="bold">
+      -20.58%
+    </text>
+
+    <text x="30" y="240" fill="#f9fafb" font-size="16" font-weight="bold">
+      Final Displacement Error (FDE)
+    </text>
+
+    <rect x="30" y="255" width="478" height="25" rx="6" fill="#ea580c"/>
+    <text x="518" y="273" fill="#f9fafb" font-size="14">49.77 cm</text>
+
+    <rect x="30" y="290" width="380" height="25" rx="6" fill="#a855f7"/>
+    <text x="420" y="308" fill="#f9fafb" font-size="14">39.61 cm</text>
+
+    <text x="765" y="273" text-anchor="end" fill="#4ade80" font-size="24" font-weight="bold">
+      -20.41%
+    </text>
+
+    <text x="30" y="343" fill="#9ca3af" font-size="12">
+      Lower error is better. Percentages represent relative error reduction against the baseline.
+    </text>
+  </g>
+</svg>
